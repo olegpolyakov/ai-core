@@ -13,7 +13,8 @@
         "lint": "eslint ./src",
         "test": "vitest run",
         "test:watch": "vitest",
-        "preversion": "npm update --package-lock-only --workspaces=false && git add package-lock.json"
+        "preversion": "npm update --workspaces=false && npm test",
+        "postversion": "git push --follow-tags && rm -rf node_modules"
     },
     "dependencies": {
         "@anthropic-ai/sdk": "^0.127.0",
