@@ -27,7 +27,7 @@
     "devDependencies": {
         "eslint": "^9.39.0",
         "typescript": "^5.9.0",
-        "vitest": "^4.0.0"
+        "vitest": "^4.1.0"
     },
     "repository": {
         "type": "git",
